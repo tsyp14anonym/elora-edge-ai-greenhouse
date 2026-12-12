@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" width="1280" height="820" role="img" aria-label="ELORA system architecture">
+<defs>
+<marker id="ah-2f6b46" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6b46"/></marker>
+<marker id="ah-4aa3df" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4aa3df"/></marker>
+<marker id="ah-c98a12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c98a12"/></marker>
+<marker id="ah-6b7a99" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7a99"/></marker>
+<marker id="ah-5fb36a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5fb36a"/></marker>
+<marker id="ah-d9534f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d9534f"/></marker>
+<linearGradient id="pi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f4a2f"/><stop offset="1" stop-color="#082a1b"/></linearGradient>
+</defs>
+<rect width="1280" height="820" rx="22" fill="#f6f9f1"/>
+<rect x="1" y="1" width="1278" height="818" rx="21" fill="none" stroke="#d6e4cf" stroke-width="2"/>
+<text x="50" y="52" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#2a78ad" text-anchor="start" letter-spacing="3">SENSE</text>
+<text x="400" y="52" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#0f4a2f" text-anchor="start" letter-spacing="2">DECIDE · on the Raspberry Pi 3B, no cloud</text>
+<text x="985" y="52" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#a8730a" text-anchor="start" letter-spacing="3">ACT</text>
+<rect x="40" y="72" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="97" r="6" fill="#4aa3df"/>
+<text x="80" y="94" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >Capacitive soil probe</text>
+<text x="80" y="112" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >via Arduino Uno (USB serial)</text>
+<rect x="40" y="130" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="155" r="6" fill="#4aa3df"/>
+<text x="80" y="152" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >DHT22</text>
+<text x="80" y="170" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >air temperature · humidity</text>
+<rect x="40" y="188" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="213" r="6" fill="#4aa3df"/>
+<text x="80" y="210" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >BH1750</text>
+<text x="80" y="228" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >light intensity (I²C)</text>
+<rect x="40" y="246" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="271" r="6" fill="#4aa3df"/>
+<text x="80" y="268" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >JSN-SR04T</text>
+<text x="80" y="286" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >tank water level</text>
+<rect x="40" y="304" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="329" r="6" fill="#4aa3df"/>
+<text x="80" y="326" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >Flame sensor</text>
+<text x="80" y="344" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >fire signal 1</text>
+<rect x="40" y="362" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="387" r="6" fill="#4aa3df"/>
+<text x="80" y="384" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >Pi Camera</text>
+<text x="80" y="402" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >crop images · fire signal 2</text>
+<rect x="40" y="420" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="445" r="6" fill="#4aa3df"/>
+<text x="80" y="442" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >RFID RC522</text>
+<text x="80" y="460" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >badge access (SPI)</text>
+<rect x="40" y="478" width="290" height="50" rx="12" fill="#e7f3fb" stroke="#4aa3df" stroke-width="1.5"/>
+<circle cx="62" cy="503" r="6" fill="#4aa3df"/>
+<text x="80" y="500" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#143a55" text-anchor="start" >2 × LDR</text>
+<text x="80" y="518" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >light direction for the tracker</text>
+<rect x="40" y="540" width="290" height="70" rx="12" fill="#ffffff" stroke="#4aa3df" stroke-width="2"/>
+<path d="M60 575 C70 563 70 563 80 575 M52 580 C70 556 70 556 88 580" stroke="#4aa3df" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="104" y="566" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#143a55" text-anchor="start" >nRF24L01+ PA/LNA link</text>
+<text x="104" y="584" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >2.4 GHz · channel 78 · 250 kbps</text>
+<text x="104" y="600" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#44667d" text-anchor="start" >remote sensor nodes · SFAR1</text>
+<rect x="380" y="66" width="520" height="544" rx="18" fill="url(#pi)" stroke="#0a2a1b" stroke-width="2"/>
+<text x="406" y="100" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="800" fill="#ffffff" text-anchor="start" >Raspberry Pi 3B · edge controller</text>
+<rect x="780" y="80" width="96" height="28" rx="14" fill="#b8f08a"/>
+<text x="828" y="99" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="800" fill="#0b2e1f" text-anchor="middle" >2 s cycle</text>
+<rect x="402" y="128" width="232" height="96" rx="12" fill="#ffffff" stroke="#cfe3c6" stroke-width="1"/>
+<text x="418" y="158" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#0f4a2f" text-anchor="start" >Random Forest</text>
+<text x="418" y="182" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >irrigation · every 10 min</text>
+<text x="418" y="200" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >water stress 3 h ahead · thr 0.30</text>
+<rect x="646" y="128" width="232" height="96" rx="12" fill="#ffffff" stroke="#cfe3c6" stroke-width="1"/>
+<text x="662" y="158" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#0f4a2f" text-anchor="start" >YOLO11n (NCNN)</text>
+<text x="662" y="182" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >leaf · fire · smoke · every 30 s</text>
+<text x="662" y="200" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >fire in 2 consecutive frames</text>
+<rect x="402" y="238" width="232" height="96" rx="12" fill="#ffffff" stroke="#cfe3c6" stroke-width="1"/>
+<text x="418" y="268" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#0f4a2f" text-anchor="start" >Climate rules</text>
+<text x="418" y="292" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >heat &lt; 18 °C · stop &gt; 21 °C</text>
+<text x="418" y="310" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >fan &gt; 28 °C or 85 % humidity</text>
+<rect x="646" y="238" width="232" height="96" rx="12" fill="#ffffff" stroke="#cfe3c6" stroke-width="1"/>
+<text x="662" y="268" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#0f4a2f" text-anchor="start" >Tree agent (edge_ai)</text>
+<text x="662" y="292" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >pure Python, no ML library</text>
+<text x="662" y="310" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >irrigation · climate · anomaly</text>
+<rect x="402" y="348" width="476" height="122" rx="12" fill="#7a1f1b" stroke="#e46b64" stroke-width="2"/>
+<text x="420" y="376" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#ffe8e6" text-anchor="start" >SAFETY LAYER — always has the last word</text>
+<text x="420" y="398" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#ffd2cf" text-anchor="start" >flame → pump cut, buzzer on  ·  tank low → no irrigation</text>
+<text x="420" y="418" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#ffd2cf" text-anchor="start" >sensor missing → no blind watering</text>
+<text x="420" y="438" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#ffd2cf" text-anchor="start" >POMPE_BLOQUEE → pump locked until a person unlocks it</text>
+<text x="420" y="458" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#ffd2cf" text-anchor="start" >every pulse ended by a hardware timer (≤ 10 s)</text>
+<rect x="402" y="482" width="232" height="108" rx="12" fill="#ffffff" stroke="#cfe3c6" stroke-width="1"/>
+<text x="418" y="508" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#0f4a2f" text-anchor="start" >Edge API</text>
+<text x="418" y="530" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#4d6a58" text-anchor="start" >GET /etat · POST /commande</text>
+<text x="418" y="550" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >manual override from the apps</text>
+<text x="418" y="570" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >FastAPI server in this repo</text>
+<rect x="646" y="482" width="232" height="108" rx="12" fill="#ffffff" stroke="#cfe3c6" stroke-width="1"/>
+<text x="662" y="508" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#0f4a2f" text-anchor="start" >Decision journal</text>
+<text x="662" y="530" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#4d6a58" text-anchor="start" >SQLite · every automatic</text>
+<text x="662" y="550" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >action with its inputs</text>
+<text x="662" y="570" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#4d6a58" text-anchor="start" >and the reason (“Why?”)</text>
+<rect x="950" y="72" width="290" height="50" rx="12" fill="#fdf1d6" stroke="#f5b94a" stroke-width="1.5"/>
+<rect x="962" y="89" width="16" height="16" rx="4" fill="#f5b94a"/>
+<text x="990" y="94" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#6b4608" text-anchor="start" >Water pump + relay</text>
+<text x="990" y="112" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >12 V · hardware-timed pulses</text>
+<rect x="950" y="130" width="290" height="50" rx="12" fill="#fdf1d6" stroke="#f5b94a" stroke-width="1.5"/>
+<rect x="962" y="147" width="16" height="16" rx="4" fill="#f5b94a"/>
+<text x="990" y="152" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#6b4608" text-anchor="start" >Ventilation fan</text>
+<text x="990" y="170" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >12 V · hysteresis</text>
+<rect x="950" y="188" width="290" height="50" rx="12" fill="#fdf1d6" stroke="#f5b94a" stroke-width="1.5"/>
+<rect x="962" y="205" width="16" height="16" rx="4" fill="#f5b94a"/>
+<text x="990" y="210" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#6b4608" text-anchor="start" >Heating lamp</text>
+<text x="990" y="228" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >on below 18 °C</text>
+<rect x="950" y="246" width="290" height="50" rx="12" fill="#fdf1d6" stroke="#f5b94a" stroke-width="1.5"/>
+<rect x="962" y="263" width="16" height="16" rx="4" fill="#f5b94a"/>
+<text x="990" y="268" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#6b4608" text-anchor="start" >Buzzer</text>
+<text x="990" y="286" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >fire and safety alarm</text>
+<rect x="950" y="304" width="290" height="50" rx="12" fill="#fdf1d6" stroke="#f5b94a" stroke-width="1.5"/>
+<rect x="962" y="321" width="16" height="16" rx="4" fill="#f5b94a"/>
+<text x="990" y="326" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#6b4608" text-anchor="start" >RGB LED</text>
+<text x="990" y="344" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >red / green badge status</text>
+<rect x="950" y="362" width="290" height="50" rx="12" fill="#fdf1d6" stroke="#f5b94a" stroke-width="1.5"/>
+<rect x="962" y="379" width="16" height="16" rx="4" fill="#f5b94a"/>
+<text x="990" y="384" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#6b4608" text-anchor="start" >MG995 servo</text>
+<text x="990" y="402" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >solar panel tracker</text>
+<rect x="950" y="430" width="290" height="180" rx="12" fill="#fff7e0" stroke="#f5b94a" stroke-width="2"/>
+<text x="970" y="462" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#a8730a" text-anchor="start" letter-spacing="2">POWER · off-grid</text>
+<text x="970" y="492" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#6b4608" text-anchor="start" >Solar panel  →  12 V battery</text>
+<text x="970" y="516" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#6b4608" text-anchor="start" >→  buck converter  →  5 V</text>
+<text x="970" y="546" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >nRF24 modules: 5 V → 3.3 V adapter</text>
+<text x="970" y="564" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >+ 100 µF across VCC/GND (never 5 V)</text>
+<text x="970" y="590" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#8a6a2a" text-anchor="start" >Panel follows the light via 2 LDR</text>
+<rect x="380" y="664" width="330" height="120" rx="12" fill="#eef1f7" stroke="#6b7a99" stroke-width="2"/>
+<text x="400" y="696" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#2c3652" text-anchor="start" >NestJS backend</text>
+<text x="400" y="720" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#4a5776" text-anchor="start" >REST + WebSocket bridge</text>
+<text x="400" y="740" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#4a5776" text-anchor="start" >better-sqlite3: accounts · history · alerts</text>
+<text x="400" y="760" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#4a5776" text-anchor="start" >relays the Edge API unchanged</text>
+<rect x="760" y="664" width="480" height="120" rx="12" fill="#e9f6e1" stroke="#5fb36a" stroke-width="2"/>
+<text x="780" y="696" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#1d5a2b" text-anchor="start" >Apps · over the site’s 4G hotspot</text>
+<text x="780" y="720" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#3b6e48" text-anchor="start" >Flutter mobile app  ·  HTML/JS web app</text>
+<text x="780" y="740" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#3b6e48" text-anchor="start" >live data · history · alerts · manual control</text>
+<text x="780" y="760" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#3b6e48" text-anchor="start" >three.js 3D greenhouse view</text>
+<rect x="40" y="664" width="290" height="120" rx="12" fill="#ffffff" stroke="#c9d8c2" stroke-width="1.5"/>
+<text x="60" y="696" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="800" fill="#2f4f3b" text-anchor="start" >Test bench</text>
+<text x="60" y="720" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#4d6a58" text-anchor="start" >Station 1 · ESP32 transmitter</text>
+<text x="60" y="740" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#4d6a58" text-anchor="start" >Station 2 · ESP32 receiver + Wi-Fi page</text>
+<text x="60" y="760" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500" fill="#4d6a58" text-anchor="start" >validates the nRF24 link first</text>
+<path d="M332 330 L378 330" stroke="#4aa3df" stroke-width="3" fill="none" marker-end="url(#ah-4aa3df)"/>
+<path d="M902 330 L948 330" stroke="#c98a12" stroke-width="3" fill="none" marker-end="url(#ah-c98a12)"/>
+<path d="M640 612 L640 662" stroke="#6b7a99" stroke-width="3" fill="none" marker-start="url(#ah-6b7a99)" marker-end="url(#ah-6b7a99)"/>
+<path d="M712 724 L758 724" stroke="#5fb36a" stroke-width="3" fill="none" marker-start="url(#ah-5fb36a)" marker-end="url(#ah-5fb36a)"/>
+<text x="1020" y="650" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="1" font-weight="500" fill="#17301f" text-anchor="start" ></text>
+</svg>

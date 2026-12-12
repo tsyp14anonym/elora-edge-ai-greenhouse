@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="ELORA: solar-powered, fully offline edge-AI greenhouse controller">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06231a"/>
+      <stop offset="0.55" stop-color="#0d3b27"/>
+      <stop offset="1" stop-color="#1b6b3a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd978" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#f5b94a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f5b94a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b8f08a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+
+  <!-- sun glow -->
+  <circle cx="1010" cy="120" r="230" fill="url(#sun)"/>
+
+  <!-- greenhouse line drawing -->
+  <g transform="translate(850 70)" fill="none" stroke="#c9f5a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.95">
+    <path d="M30 250 V120 L180 30 L330 120 V250 Z" fill="#ffffff" fill-opacity="0.05"/>
+    <path d="M30 120 H330" stroke-opacity="0.55"/>
+    <path d="M180 30 V250" stroke-opacity="0.35"/>
+    <path d="M105 75 V250 M255 75 V250" stroke-opacity="0.25"/>
+    <path d="M0 250 H360" stroke-width="4"/>
+    <!-- plant -->
+    <path d="M180 250 V170" stroke="#7fe08d" stroke-width="4"/>
+    <path d="M180 205 C150 205 138 188 140 172 C162 172 178 184 180 205 Z" fill="#7fe08d" fill-opacity="0.8" stroke="#7fe08d"/>
+    <path d="M180 190 C210 190 222 173 220 157 C198 157 182 169 180 190 Z" fill="#7fe08d" fill-opacity="0.8" stroke="#7fe08d"/>
+    <path d="M180 170 C165 160 164 140 176 128 C188 140 190 158 180 170 Z" fill="#a8f08a" fill-opacity="0.9" stroke="#a8f08a"/>
+  </g>
+  <!-- sun disc -->
+  <circle cx="1090" cy="95" r="26" fill="#ffd978"/>
+  <g stroke="#ffd978" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <path d="M1090 52V40M1090 150V138M1047 95H1035M1145 95H1133M1060 65l-9-9M1129 134l-9-9M1120 65l9-9M1051 134l9-9" transform="translate(0 0)"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="64" y="188" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="128" font-weight="800" letter-spacing="14" fill="url(#word)">ELORA</text>
+  <text x="68" y="238" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="500" fill="#d8f5c6">Solar-powered, fully offline edge-AI greenhouse controller</text>
+
+  <!-- chips -->
+  <g font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="600" fill="#eafbe0">
+    <rect x="64" y="274" width="188" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#b8f08a" stroke-opacity="0.5"/>
+    <text x="158" y="300" text-anchor="middle">Raspberry Pi 3B</text>
+    <rect x="264" y="274" width="156" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#b8f08a" stroke-opacity="0.5"/>
+    <text x="342" y="300" text-anchor="middle">Random Forest</text>
+    <rect x="432" y="274" width="120" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#b8f08a" stroke-opacity="0.5"/>
+    <text x="492" y="300" text-anchor="middle">YOLO11n</text>
+    <rect x="564" y="274" width="142" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#b8f08a" stroke-opacity="0.5"/>
+    <text x="635" y="300" text-anchor="middle">nRF24 radio</text>
+    <rect x="64" y="326" width="130" height="40" rx="20" fill="#f5b94a" fill-opacity="0.22" stroke="#f5b94a" stroke-opacity="0.7"/>
+    <text x="129" y="352" text-anchor="middle" fill="#ffe3a8">No cloud</text>
+    <rect x="206" y="326" width="170" height="40" rx="20" fill="#f5b94a" fill-opacity="0.22" stroke="#f5b94a" stroke-opacity="0.7"/>
+    <text x="291" y="352" text-anchor="middle" fill="#ffe3a8">Off-grid solar</text>
+    <rect x="388" y="326" width="330" height="40" rx="20" fill="#f5b94a" fill-opacity="0.22" stroke="#f5b94a" stroke-opacity="0.7"/>
+    <text x="553" y="352" text-anchor="middle" fill="#ffe3a8">Safety always has the last word</text>
+  </g>
+</svg>
