@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+# Keep GitHub language statistics about the project's own code
+app/web/vendor/** linguist-vendored
+docs/** linguist-documentation
+notebooks/*.ipynb linguist-documentation
+*.pdf binary
+*.onnx binary
+*.joblib binary
+*.pt binary

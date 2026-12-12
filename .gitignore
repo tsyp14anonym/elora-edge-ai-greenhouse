@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+pip_err.txt
+# Gros fichiers régénérables par les scripts
+vision/raw/
+vision/datasets/
+vision/runs/
+vision/captures/
+*.pt
+!vision/models/*.pt
+app/server/data/
+edge_ai/edge/logs/
+
+# Node / Flutter build output and local config
+node_modules/
+dist/
+.dart_tool/
+build/
+!edge_ai/build/
+.env
+.env.*
+!.env.example
+.DS_Store

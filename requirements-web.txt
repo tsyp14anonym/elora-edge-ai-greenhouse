@@ -1,0 +1,3 @@
+# Web demo only (simulation): no ML training or camera libraries
+fastapi
+uvicorn[standard]
